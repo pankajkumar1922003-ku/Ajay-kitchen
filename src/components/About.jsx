@@ -21,7 +21,7 @@ const About = () => {
           <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-accent/20 blur-3xl" />
 
           <img
-            src="/public/Chimney Service.png"
+            src="/Chimney Service.png"
             alt="Professional home appliance technician at work"
             loading="lazy"
             className="relative h-[380px] w-full rounded-3xl object-cover shadow-xl sm:h-[480px]"
